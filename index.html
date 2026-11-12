@@ -263,6 +263,25 @@
       .tile, .tile--tall { min-height: 420px; }
     }
   </style>
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-13F9ZHEM84"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-13F9ZHEM84');
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a') : null;
+      if (!a || !a.href) return;
+      if (a.href.indexOf('calendar.google.com/appointments') !== -1) {
+        gtag('event', 'book_call_click', { page: location.pathname });
+      } else if (a.href.indexOf('mailto:') === 0 && a.href.indexOf('Leak') !== -1) {
+        gtag('event', 'leak_check_request', { page: location.pathname });
+      } else if (a.href.indexOf('mailto:') === 0) {
+        gtag('event', 'email_click', { page: location.pathname });
+      }
+    });
+  </script>
 </head>
 <body>
 
