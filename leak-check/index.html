@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Free Direct-Booking Leak Check for Boutique Hotels | Satori</title>
-  <meta name="description" content="Send us your hotel and we will show you, within 48 hours, where you are losing margin to the booking platforms. Free, from a hotel marketing agency for independent hotels." />
+  <meta name="description" content="Send us your hotel and we will show you, on a 20-minute call, where you are losing margin to the booking platforms. Free, from a full-service marketing agency for boutique hotels." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Free Direct-Booking Leak Check for Boutique Hotels | Satori" />
-  <meta property="og:description" content="Send us your hotel and we will show you, within 48 hours, where you are losing margin to the booking platforms. Free, from a hotel marketing agency for independent hotels." />
+  <meta property="og:description" content="Send us your hotel and we will show you, on a 20-minute call, where you are losing margin to the booking platforms. Free, from a full-service marketing agency for boutique hotels." />
   <meta property="og:url" content="https://satori-destinations.com/leak-check/" />
   <meta property="og:site_name" content="Satori" />
   <meta property="og:locale" content="en_CA" />
@@ -17,7 +17,7 @@
   <meta property="og:image:alt" content="Satori, a hospitality marketing agency for independent hotels" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Free Direct-Booking Leak Check for Boutique Hotels | Satori" />
-  <meta name="twitter:description" content="Send us your hotel and we will show you, within 48 hours, where you are losing margin to the booking platforms. Free, from a hotel marketing agency for independent hotels." />
+  <meta name="twitter:description" content="Send us your hotel and we will show you, on a 20-minute call, where you are losing margin to the booking platforms. Free, from a full-service marketing agency for boutique hotels." />
   <meta name="twitter:image" content="https://satori-destinations.com/assets/og-image.png?v=fa0f5c3c" />
   <link rel="canonical" href="https://satori-destinations.com/leak-check/" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -266,6 +266,22 @@
     .lc-list li { padding-left: 24px; position: relative; color: rgba(243,236,221,.86); }
     .lc-list li::before { content: ""; position: absolute; left: 0; top: 13px; width: 12px; height: 1px; background: #E9D9BC; }
     .small { font-size: 14px; color: rgba(243,236,221,.62); margin-top: 18px; }
+    .lc-team { margin-top: 26px; font-size: 15px !important; color: rgba(243,236,221,.7) !important; }
+    .lc-form { display: grid; gap: 12px; width: min(460px, 100%); }
+    .lc-form label { display: grid; gap: 6px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: rgba(243,236,221,.8); }
+    .lc-form input[type="text"], .lc-form input[type="email"] { width: 100%; font: inherit; font-size: 16px; letter-spacing: 0; text-transform: none; color: var(--cream); background: rgba(31,26,21,.45); border: 1px solid rgba(243,236,221,.42); border-radius: 10px; padding: 12px 14px; }
+    .lc-form input::placeholder { color: rgba(243,236,221,.45); }
+    .lc-form input:focus { outline: 2px solid var(--cream); outline-offset: 1px; border-color: var(--cream); }
+    .lc-form button.btn { border: 0; cursor: pointer; font-family: inherit; }
+    .lc-form button.btn[disabled] { opacity: .6; cursor: default; }
+    .lc-form .btns { margin-top: 6px; }
+    .lc-form[hidden], .lc-thanks[hidden], .lc-error[hidden] { display: none; }
+    .lc-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+    .lc-error { font-size: 14px !important; color: #FFD9C7 !important; margin: 0; }
+    .lc-error a, .lc-thanks p a { text-decoration: underline; color: inherit; }
+    .lc-thanks { width: min(460px, 100%); }
+    .lc-thanks h2 { font-family: "Fraunces", serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); margin: 0 0 12px; color: var(--cream); }
+    .lc-thanks .btns { margin-top: 22px; }
   </style>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-13F9ZHEM84"></script>
@@ -307,24 +323,49 @@
     <section class="hero lc">
       <img class="film" src="/assets/img/hero.webp" width="2000" height="1333" alt="Boutique hotel terrace overlooking the mountains at golden hour" fetchpriority="high" />
       <div class="wrap hero-inner">
-        <p class="label">Free for independent hotels · Results in 48 hours</p>
+        <p class="label">Free for independent hotels · A 20-minute walkthrough</p>
         <h1>Where is your hotel <em>leaking margin?</em></h1>
         <div class="hero-foot">
           <div>
-            <p>Send us your hotel's name. Within 48 hours we'll send back a short, honest read on where direct bookings and margin are slipping away:</p>
+            <p>Tell us about your hotel. We prepare a short, honest read on where direct bookings and margin are slipping away, then walk you through it on a 20-minute call:</p>
             <ul class="lc-list">
               <li>Whether the booking platforms are undercutting your own website</li>
               <li>How your booking path performs on a phone</li>
               <li>How your website and social presence compare to the stay your reviews describe</li>
               <li>The one change likely to earn back the most</li>
             </ul>
+            <p class="lc-team">Satori is a full-service marketing team for boutique hotels: pricing, direct bookings, web, social and photography, for about the cost of one hire.</p>
           </div>
           <div>
-            <div class="btns">
-              <a class="btn" href="mailto:hello@satori-destinations.com?subject=Leak%20check%20request&body=Hotel%20name%3A%20%0AWebsite%3A%20%0ANumber%20of%20rooms%3A%20%0AYour%20name%20and%20role%3A%20%0A">Request my leak check <span class="arrow">→</span></a>
-              <a class="btn btn--ghost" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Or book a call</a>
+            <form class="lc-form" id="lc-form" novalidate>
+              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" class="lc-hp" aria-hidden="true" />
+              <label>Hotel name
+                <input type="text" name="hotel" required autocomplete="organization" />
+              </label>
+              <label>Hotel website
+                <input type="text" name="website" required inputmode="url" autocomplete="url" placeholder="yourhotel.com" />
+              </label>
+              <label>Number of rooms
+                <input type="text" name="rooms" required inputmode="numeric" />
+              </label>
+              <label>Your name and role
+                <input type="text" name="name" required autocomplete="name" />
+              </label>
+              <label>Email
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <p class="lc-error" id="lc-error" role="alert" hidden></p>
+              <div class="btns">
+                <button class="btn" type="submit" id="lc-submit">Request my leak check <span class="arrow">→</span></button>
+                <a class="btn btn--ghost" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Or book a call</a>
+              </div>
+              <p class="small">No cost, no obligation. Next step: pick a time for your walkthrough.</p>
+            </form>
+            <div class="lc-thanks" id="lc-thanks" role="status" tabindex="-1" hidden>
+              <h2>Got it. <em>Now pick a time.</em></h2>
+              <p>We will prepare your leak check and walk you through it on a 20-minute call. Choose a time that suits you:</p>
+              <div class="btns"><a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Choose my walkthrough time <span class="arrow">→</span></a></div>
             </div>
-            <p class="small">No cost, no obligation. We only need your hotel's name and website.</p>
           </div>
         </div>
       </div>
@@ -363,5 +404,55 @@
     </div>
   </footer>
 
+  <script>
+    (function () {
+      var form = document.getElementById('lc-form');
+      if (!form || !window.fetch) return;
+      var err = document.getElementById('lc-error');
+      var btn = document.getElementById('lc-submit');
+      var thanks = document.getElementById('lc-thanks');
+      var FALLBACK = "mailto:hello@satori-destinations.com?subject=Leak%20check%20request&body=Hotel%20name%3A%20%0AWebsite%3A%20%0ANumber%20of%20rooms%3A%20%0AYour%20name%20and%20role%3A%20%0A";
+      function fail(msg, el) { err.textContent = msg; err.hidden = false; if (el) el.focus(); }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        err.hidden = true;
+        if (form.elements.botcheck.checked) return;
+        var names = ['hotel', 'website', 'rooms', 'name', 'email'];
+        for (var i = 0; i < names.length; i++) {
+          var el = form.elements[names[i]];
+          if (!el.value.trim()) return fail('Please fill in all five fields.', el);
+        }
+        var email = form.elements.email.value.trim();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('That email address does not look right.', form.elements.email);
+        btn.disabled = true;
+        var hotel = form.elements.hotel.value.trim();
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            access_key: 'b92e5d80-f295-4772-9998-b5e3aaeba310',
+            subject: 'Leak check request: ' + hotel,
+            from_name: 'Satori leak check form',
+            replyto: email,
+            Hotel: hotel,
+            Website: form.elements.website.value.trim(),
+            Rooms: form.elements.rooms.value.trim(),
+            'Name and role': form.elements.name.value.trim(),
+            Email: email
+          })
+        }).then(function (r) { return r.json(); })
+          .then(function (j) {
+            if (!j || !j.success) throw new Error('not sent');
+            if (window.gtag) gtag('event', 'leak_check_request', { page: location.pathname, method: 'form' });
+            form.hidden = true; thanks.hidden = false; thanks.focus();
+          })
+          .catch(function () {
+            btn.disabled = false;
+            err.innerHTML = 'That did not send. Please try again, or <a href="' + FALLBACK + '">email us instead</a>.';
+            err.hidden = false;
+          });
+      });
+    })();
+  </script>
 </body>
 </html>
