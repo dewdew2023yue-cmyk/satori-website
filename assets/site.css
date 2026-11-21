@@ -815,7 +815,7 @@ footer { background: var(--ink); color: var(--cream); padding: 104px 0 52px; }
     radial-gradient(90% 80% at 8% 100%, rgba(140, 154, 126, 0.18) 0%, rgba(140, 154, 126, 0) 62%),
     linear-gradient(180deg, var(--cream) 0%, var(--cream-deep) 100%);
 }
-.page-hero-inner { position: relative; z-index: 2; padding: 84px 0 76px; }
+.page-hero-inner { position: relative; z-index: 2; padding-top: 84px; padding-bottom: 76px; }
 .page-hero h1 {
   font-size: var(--t-5);
   letter-spacing: -0.02em;
@@ -940,7 +940,7 @@ footer { background: var(--ink); color: var(--cream); padding: 104px 0 52px; }
 }
 
 @media (max-width: 620px) {
-  .page-hero-inner { padding: 56px 0 50px; }
+  .page-hero-inner { padding-top: 56px; padding-bottom: 50px; }
   .book-panel { padding: 28px 22px; }
   .plate--band { aspect-ratio: 3 / 2; }
 }
