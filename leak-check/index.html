@@ -276,6 +276,7 @@
     .lc-form button.btn[disabled] { opacity: .6; cursor: default; }
     .lc-form .btns { margin-top: 6px; }
     .lc-form[hidden], .lc-thanks[hidden], .lc-error[hidden] { display: none; }
+    .lc-opt { text-transform: none; letter-spacing: 0; opacity: .7; }
     .lc-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
     .lc-error { font-size: 14px !important; color: #FFD9C7 !important; margin: 0; }
     .lc-error a, .lc-thanks p a { text-decoration: underline; color: inherit; }
@@ -351,8 +352,8 @@
               <label>Hotel website
                 <input type="text" name="website" required inputmode="url" autocomplete="url" placeholder="yourhotel.com" />
               </label>
-              <label>Number of rooms
-                <input type="text" name="rooms" required inputmode="numeric" />
+              <label>Number of rooms <span class="lc-opt">(optional)</span>
+                <input type="text" name="rooms" inputmode="numeric" />
               </label>
               <label>Your name and role
                 <input type="text" name="name" required autocomplete="name" />
@@ -363,7 +364,7 @@
               <p class="lc-error" id="lc-error" role="alert" hidden></p>
               <div class="btns">
                 <button class="btn" type="submit" id="lc-submit">Request my leak check <span class="arrow">→</span></button>
-                <a class="btn btn--ghost" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Or book a call</a>
+                <a class="btn btn--ghost" href="/book/#inquire">Or book a call</a>
               </div>
               <p class="small">No cost, no obligation. Next step: pick a time for your walkthrough.</p>
             </form>
@@ -398,7 +399,7 @@
       <div class="foot-cta">
         <h2>Let's make your hotel look as good <em>as it feels.</em></h2>
         <div class="btns">
-          <a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Book an intro call <span class="arrow">→</span></a>
+          <a class="btn" href="/book/#inquire">Book an intro call <span class="arrow">→</span></a>
           <span class="note">Twenty minutes, tell us your story.</span>
         </div>
       </div>
@@ -424,10 +425,10 @@
         e.preventDefault();
         err.hidden = true;
         if (form.elements.botcheck.checked) return;
-        var names = ['hotel', 'website', 'rooms', 'name', 'email'];
+        var names = ['hotel', 'website', 'name', 'email'];
         for (var i = 0; i < names.length; i++) {
           var el = form.elements[names[i]];
-          if (!el.value.trim()) return fail('Please fill in all five fields.', el);
+          if (!el.value.trim()) return fail('Please fill in the required fields.', el);
         }
         var email = form.elements.email.value.trim();
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('That email address does not look right.', form.elements.email);
@@ -462,6 +463,6 @@
     })();
   </script>
   <nav class="mbar" id="mbar" data-mode="leak" aria-label="Book a call" aria-hidden="true"><a class="mbar-p" data-k="leak" href="#lc-form">Get my free leak check</a></nav>
-  <script src="/assets/mobile-bar.js?v=1" defer></script>
+  <script src="/assets/mobile-bar.js?v=2" defer></script>
 </body>
 </html>

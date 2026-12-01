@@ -33,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,0..100;1,9..144,400..500,0..100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/site.css?v=7cc5aa4e" />
+  <link rel="stylesheet" href="/assets/site.css?v=5a45d605" />
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://satori-destinations.com/#satori", "name": "Satori", "url": "https://satori-destinations.com/", "email": "hello@satori-destinations.com", "image": "https://satori-destinations.com/assets/og-image.png", "logo": "https://satori-destinations.com/logo.png", "description": "A hospitality marketing agency for independent boutique hotels: pricing and direct bookings, brand, website, social, photography and paid media.", "foundingDate": "2025", "address": {"@type": "PostalAddress", "addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA"}, "areaServed": [{"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}], "knowsAbout": ["direct booking strategy", "hotel revenue management", "boutique hotel brand positioning", "wellness retreat programming", "hospitality marketing"], "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Satori Audit", "description": "A working session that ends in a play-by-play, closing with two numbers: what booking platforms take each year, and the ceiling the property could reach."}}, "location": [{"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA"}}, {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US"}}]}</script>
   <!-- Google Analytics 4 -->
@@ -75,7 +75,7 @@
       </nav>
       <div class="header-right">
         <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-        <a href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP" class="pill">Book an intro call</a>
+        <a href="#inquire" class="pill">Book an intro call</a>
       </div>
     </div>
   </header>
@@ -87,7 +87,7 @@
         <h2 class="kicker"><span class="k-num" aria-hidden="true">01</span>Start here</h2>
         <h1>Twenty minutes, tell us your story.</h1>
         <p class="subline">Most partnerships begin with a conversation, not a proposal. <em>But we like to talk first.</em></p>
-        <div class="cta-block" style="margin-top: 28px;"><a href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP" class="btn">Book an intro call</a><span class="cta-note">Twenty minutes, by video or phone.</span></div>
+        <div class="cta-block" style="margin-top: 28px;"><a href="#inquire" class="btn">Book an intro call</a><span class="cta-note">Twenty minutes, by video or phone.</span></div>
       </div>
     </section>
 
@@ -110,18 +110,32 @@
             <p class="prose-lead" style="margin-top: 28px;">The whole team, for about the cost of one marketing hire.</p>
           </div>
 
-          <div class="book-panel">
+          <div class="book-panel" id="inquire">
             <h2>Book an intro call</h2>
-            <p style="color: var(--ink-soft);">A short conversation to see whether there's a fit. No deck, no pressure.</p>
-            <ul class="book-list">
-              <li>Twenty minutes, by video or phone.</li>
-              <li>We'll ask about your rooms, your rates and how guests book you today.</li>
-              <li>You'll leave with at least one thing worth doing, fit or not.</li>
-            </ul>
-            <div class="cta-block">
-          <a href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP" class="btn">Book an intro call</a>
-          <span class="cta-note">Twenty minutes, tell us your story.</span>
-        </div>
+            <p style="color: var(--ink-soft);">Tell us a little about your hotel. We'll reply by email with a couple of times that work. No deck, no pressure.</p>
+            <form class="inq-form" id="inq-form" novalidate>
+              <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" class="inq-hp" aria-hidden="true" />
+              <label>Your name
+                <input type="text" name="name" required autocomplete="name" />
+              </label>
+              <label>Email
+                <input type="email" name="email" required autocomplete="email" />
+              </label>
+              <label>Hotel website
+                <input type="text" name="website" required inputmode="url" autocomplete="url" placeholder="yourhotel.com" />
+              </label>
+              <label><span>Anything we should know? <span class="inq-opt">(optional)</span></span>
+                <textarea name="note" rows="3" placeholder="Rooms, what you'd like to change, a good time to talk"></textarea>
+              </label>
+              <p class="inq-error" id="inq-error" role="alert" hidden></p>
+              <button class="btn" type="submit" id="inq-submit">Request an intro call</button>
+              <p class="cta-note">Twenty minutes, by video or phone. You'll leave with at least one thing worth doing, fit or not.</p>
+            </form>
+            <div class="inq-thanks" id="inq-thanks" role="status" tabindex="-1" hidden>
+              <h3>Thank you. <em>We'll be in touch soon.</em></h3>
+              <p>We'll reply by email with a couple of times for a call. Prefer to pick a time yourself? Our open times are here:</p>
+              <a href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP" class="btn">See open times</a>
+            </div>
           </div>
         </div>
       </div>
@@ -167,7 +181,7 @@
       <div class="footer-cta">
         <h2>When you're ready, we're a conversation away.</h2>
         <div class="footer-actions">
-          <a href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP" class="btn btn--light">Book an intro call</a>
+          <a href="#inquire" class="btn btn--light">Book an intro call</a>
           <span class="cta-note">Twenty minutes, tell us your story.</span>
         </div>
       </div>
@@ -212,7 +226,56 @@
     })();
   </script>
 
-  <nav class="mbar" id="mbar" data-mode="book" aria-label="Book a call" aria-hidden="true"><a class="mbar-p" data-k="book" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Book an intro call</a></nav>
-  <script src="/assets/mobile-bar.js?v=1" defer></script>
+  <script>
+    (function () {
+      var form = document.getElementById('inq-form');
+      if (!form || !window.fetch) return;
+      var err = document.getElementById('inq-error');
+      var btn = document.getElementById('inq-submit');
+      var thanks = document.getElementById('inq-thanks');
+      var FALLBACK = "mailto:hello@satori-destinations.com?subject=Intro%20call%20request";
+      function fail(msg, el) { err.textContent = msg; err.hidden = false; if (el) el.focus(); }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        err.hidden = true;
+        if (form.elements.botcheck.checked) return;
+        var names = ['name', 'email', 'website'];
+        for (var i = 0; i < names.length; i++) {
+          var el = form.elements[names[i]];
+          if (!el.value.trim()) return fail('Please add your name, email and hotel website.', el);
+        }
+        var email = form.elements.email.value.trim();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('That email address does not look right.', form.elements.email);
+        btn.disabled = true;
+        var site = form.elements.website.value.trim();
+        fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({
+            access_key: 'b92e5d80-f295-4772-9998-b5e3aaeba310',
+            subject: 'Intro call request: ' + site,
+            from_name: 'Satori intro call form',
+            replyto: email,
+            Name: form.elements.name.value.trim(),
+            Email: email,
+            Website: site,
+            Note: form.elements.note.value.trim()
+          })
+        }).then(function (r) { return r.json(); })
+          .then(function (j) {
+            if (!j || !j.success) throw new Error('not sent');
+            if (window.gtag) gtag('event', 'inquiry_submit', { page: location.pathname, method: 'form' });
+            form.hidden = true; thanks.hidden = false; thanks.focus();
+          })
+          .catch(function () {
+            btn.disabled = false;
+            err.innerHTML = 'That did not send. Please try again, or <a href="' + FALLBACK + '">email us instead</a>.';
+            err.hidden = false;
+          });
+      });
+    })();
+  </script>
+  <nav class="mbar" id="mbar" data-mode="book" data-target="inq-form" aria-label="Book a call" aria-hidden="true"><a class="mbar-p" data-k="book" href="#inquire">Book an intro call</a></nav>
+  <script src="/assets/mobile-bar.js?v=2" defer></script>
 </body>
 </html>

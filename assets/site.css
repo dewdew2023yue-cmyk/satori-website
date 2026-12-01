@@ -1099,3 +1099,26 @@ body.home {
   .article table { min-width: 0; font-size: 0.86rem; }
   .article th, .article td { padding: 10px 8px; }
 }
+
+/* Intro call inquiry form (book page) */
+#inquire { scroll-margin-top: 96px; }
+.inq-form { display: grid; gap: 14px; margin-top: 22px; }
+.inq-form label { display: grid; gap: 6px; font-size: var(--t-small); font-weight: 500; color: var(--ink); }
+.inq-form input[type="text"], .inq-form input[type="email"], .inq-form textarea {
+  width: 100%; font: inherit; font-size: 16px; font-weight: 400; color: var(--ink);
+  background: #FFFDF8; border: 1px solid #CFC2A9; border-radius: 10px; padding: 12px 14px; }
+.inq-form textarea { resize: vertical; min-height: 84px; }
+.inq-form input:focus, .inq-form textarea:focus { outline: 2px solid var(--navy); outline-offset: 1px; border-color: var(--navy); }
+.inq-form input::placeholder, .inq-form textarea::placeholder { color: #A89C88; }
+.inq-opt { font-weight: 400; color: var(--ink-soft); margin-left: 6px; }
+.inq-form .btn { border: 0; cursor: pointer; font-family: inherit; width: 100%; justify-content: center; margin-top: 4px; }
+.inq-form .btn[disabled] { opacity: .6; cursor: default; }
+.inq-form .cta-note { margin: 0; }
+.inq-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.inq-error { margin: 0; font-size: var(--t-small); color: #A23E2A; }
+.inq-error a { color: inherit; }
+.inq-form[hidden], .inq-thanks[hidden], .inq-error[hidden] { display: none; }
+.inq-thanks h3 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: 1.6rem; margin: 18px 0 10px; color: var(--ink); }
+.inq-thanks h3 em { color: var(--navy); }
+.inq-thanks p { color: var(--ink-soft); margin-bottom: 18px; }
+@media (max-width: 860px) { .book-grid .book-panel { order: -1; } }

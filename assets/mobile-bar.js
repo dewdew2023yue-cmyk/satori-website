@@ -5,7 +5,7 @@
   var mode = bar.getAttribute('data-mode') || 'default';
   var pastHero = false, footerVisible = false, targetVisible = false;
   var footer = document.querySelector('footer');
-  var form = mode === 'leak' ? document.getElementById('lc-form') : null;
+  var form = document.getElementById(bar.getAttribute('data-target') || (mode === 'leak' ? 'lc-form' : ''));
 
   function update() {
     var done = form && form.hidden;
@@ -28,10 +28,10 @@
     var a = e.target.closest('a');
     if (!a) return;
     if (typeof gtag === 'function') gtag('event', 'mobile_bar_click', { page: location.pathname, link: a.getAttribute('data-k') || '' });
-    if (form && a.getAttribute('href') === '#lc-form') {
+    if (form && (a.getAttribute('href') || '').charAt(0) === '#') {
       e.preventDefault();
       form.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      var first = form.querySelector('input[name="hotel"]');
+      var first = form.querySelector('input[type="text"], input[type="email"]');
       if (first) setTimeout(function () { first.focus({ preventScroll: true }); }, 450);
     }
   });
