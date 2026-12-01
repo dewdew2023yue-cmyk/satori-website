@@ -282,6 +282,9 @@
     .lc-thanks { width: min(460px, 100%); }
     .lc-thanks h2 { font-family: "Fraunces", serif; font-weight: 400; font-size: clamp(28px, 3vw, 38px); margin: 0 0 12px; color: var(--cream); }
     .lc-thanks .btns { margin-top: 22px; }
+    .lc-jump { display: none; }
+    @media (max-width: 960px) { .lc-jump { display: inline-flex; margin: 22px 0 6px; } }
+    #lc-form { scroll-margin-top: 96px; }
   </style>
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-13F9ZHEM84"></script>
@@ -303,6 +306,7 @@
     });
   </script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://satori-destinations.com/leak-check/#page", "url": "https://satori-destinations.com/leak-check/", "name": "Free Direct-Booking Leak Check for Boutique Hotels", "description": "A free review for independent hotels that shows, on a 20-minute call, where the property is losing margin to booking platforms.", "isPartOf": {"@id": "https://satori-destinations.com/#website"}, "about": {"@id": "https://satori-destinations.com/#satori"}}, {"@type": "Service", "name": "Direct-booking leak check", "serviceType": "Hotel direct booking review", "description": "A free review of an independent hotel's rates, booking path and listings, delivered on a 20-minute walkthrough call, showing where bookings and margin are lost to booking platforms (OTAs).", "provider": {"@id": "https://satori-destinations.com/#satori"}, "audience": {"@type": "BusinessAudience", "name": "Owners and managers of independent and boutique hotels, inns and resorts"}, "areaServed": [{"@type": "Country", "name": "Canada"}, {"@type": "Country", "name": "United States"}], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://satori-destinations.com/leak-check/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Satori", "item": "https://satori-destinations.com/"}, {"@type": "ListItem", "position": 2, "name": "Free leak check", "item": "https://satori-destinations.com/leak-check/"}]}]}</script>
+  <link rel="stylesheet" href="/assets/mobile-bar.css?v=1" />
 </head>
 <body>
 
@@ -315,7 +319,7 @@
         <a href="/#process">How we work</a>
         <a href="/#faq">FAQ</a>
         <a href="/about/">About</a>
-        <a class="cta" href="https://calendar.google.com/appointments/schedules/AcZssZ0ndSvzWlwPmbroOjTRY0KEPjkaPlGboBNWOEW8EKug4U16iPwtLyzB0hE8N6vVx075w9qA5UIP">Start a conversation</a>
+        <a class="cta" href="#lc-form">Get my free check</a>
       </nav>
     </div>
   </header>
@@ -329,6 +333,7 @@
         <div class="hero-foot">
           <div>
             <p>Tell us about your hotel. We prepare a short, honest read on where direct bookings and margin are slipping away, then walk you through it on a 20-minute call:</p>
+            <a href="#lc-form" class="btn lc-jump">Request my free leak check <span class="arrow">↓</span></a>
             <ul class="lc-list">
               <li>Whether the booking platforms are undercutting your own website</li>
               <li>How your booking path performs on a phone</li>
@@ -456,5 +461,7 @@
       });
     })();
   </script>
+  <nav class="mbar" id="mbar" data-mode="leak" aria-label="Book a call" aria-hidden="true"><a class="mbar-p" data-k="leak" href="#lc-form">Get my free leak check</a></nav>
+  <script src="/assets/mobile-bar.js?v=1" defer></script>
 </body>
 </html>

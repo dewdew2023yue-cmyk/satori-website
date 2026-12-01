@@ -1,0 +1,15 @@
+/* Mobile booking bar: fixed at the bottom of the screen on phones, shown after the first screen */
+.mbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; display: none; gap: 10px; align-items: center;
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+  background: rgba(245, 238, 223, 0.97); border-top: 1px solid #E4D8C1; box-shadow: 0 -8px 24px rgba(42, 35, 28, 0.10);
+  transform: translateY(115%); transition: transform 0.28s ease; }
+.mbar.is-on { transform: none; }
+.mbar a { display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 999px;
+  font: 500 15px/1.1 "Inter", system-ui, -apple-system, sans-serif; letter-spacing: 0; text-decoration: none; text-transform: none; }
+.mbar .mbar-p { flex: 1; background: #2B4B8C; color: #F5EEDF; }
+.mbar .mbar-s { flex: 0 0 auto; padding: 0 18px; border: 1px solid #2B4B8C; color: #2B4B8C; }
+@media (max-width: 760px) {
+  .mbar { display: flex; }
+  .foot-meta a, .footer-links a { display: inline-block; padding: 10px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .mbar { transition: none; } }
