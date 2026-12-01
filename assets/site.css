@@ -1061,3 +1061,41 @@ body.home {
 /* The thesis line is the one mid-page moment allowed to go large.
    Needs both classes to beat .display-md, which is declared later. */
 .display-md.pull-quote { font-size: var(--t-4); }
+
+/* ===== Insights articles ===== */
+.article { max-width: 720px; margin: 0 auto; color: var(--ink); }
+.article p, .article li { font-size: var(--t-body); line-height: 1.75; color: var(--ink-soft); }
+.article p { margin: 0 0 1.1em; }
+.article h2 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: clamp(1.45rem, 1.25rem + 0.9vw, 1.9rem); line-height: 1.2; color: var(--ink); margin: 2.2em 0 0.7em; }
+.article h3 { font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 1.2rem; color: var(--ink); margin: 1.6em 0 0.5em; }
+.article ul, .article ol { margin: 0 0 1.2em 1.2em; padding: 0; }
+.article li { margin-bottom: 0.45em; }
+.article strong { color: var(--ink); font-weight: 600; }
+.article a:not(.btn) { color: var(--navy); text-underline-offset: 3px; }
+.article .answer { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--navy); padding: 22px 24px; margin: 0 0 2em; }
+.article .answer p { margin: 0; color: var(--ink); }
+.article .answer .fig-label { margin-bottom: 8px; display: block; }
+.article .note { font-size: var(--t-small); color: var(--ink-soft); font-style: italic; }
+.article .table-wrap { overflow-x: auto; margin: 0 0 1.6em; }
+.article table { width: 100%; border-collapse: collapse; font-size: var(--t-small); min-width: 520px; }
+.article th, .article td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); line-height: 1.55; }
+.article th { color: var(--ink); font-weight: 600; background: var(--cream-deep); }
+.article td { color: var(--ink-soft); }
+.article details { border-top: 1px solid var(--line); padding: 16px 0; }
+.article details:last-of-type { border-bottom: 1px solid var(--line); }
+.article summary { cursor: pointer; font-weight: 600; color: var(--ink); font-size: var(--t-body); }
+.article details p { margin: 12px 0 0; }
+.article-meta { font-size: var(--t-small); color: var(--ink-soft); margin-top: 18px; }
+.related { max-width: 720px; margin: 0 auto; }
+.related ul { list-style: none; margin: 0; padding: 0; }
+.related li { border-top: 1px solid var(--line); padding: 16px 0; }
+.related li:last-child { border-bottom: 1px solid var(--line); }
+.related a { font-family: "Fraunces", Georgia, serif; font-size: 1.2rem; color: var(--ink); text-decoration: none; }
+.related a:hover { color: var(--navy); }
+.related p { margin: 6px 0 0; font-size: var(--t-small); color: var(--ink-soft); }
+.footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+.footer-links a { color: inherit; opacity: 0.8; font-size: var(--t-small); }
+@media (max-width: 600px) {
+  .article table { min-width: 0; font-size: 0.86rem; }
+  .article th, .article td { padding: 10px 8px; }
+}
