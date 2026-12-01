@@ -121,8 +121,8 @@
               <label>Email
                 <input type="email" name="email" required autocomplete="email" />
               </label>
-              <label>Hotel website
-                <input type="text" name="website" required inputmode="url" autocomplete="url" placeholder="yourhotel.com" />
+              <label>Hotel name or website
+                <input type="text" name="hotel" required autocomplete="organization" placeholder="e.g. The Harbour Inn, Camden" />
               </label>
               <label><span>Anything we should know? <span class="inq-opt">(optional)</span></span>
                 <textarea name="note" rows="3" placeholder="Rooms, what you'd like to change, a good time to talk"></textarea>
@@ -239,26 +239,26 @@
         e.preventDefault();
         err.hidden = true;
         if (form.elements.botcheck.checked) return;
-        var names = ['name', 'email', 'website'];
+        var names = ['name', 'email', 'hotel'];
         for (var i = 0; i < names.length; i++) {
           var el = form.elements[names[i]];
-          if (!el.value.trim()) return fail('Please add your name, email and hotel website.', el);
+          if (!el.value.trim()) return fail('Please add your name, email and hotel.', el);
         }
         var email = form.elements.email.value.trim();
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail('That email address does not look right.', form.elements.email);
         btn.disabled = true;
-        var site = form.elements.website.value.trim();
+        var hotel = form.elements.hotel.value.trim();
         fetch('https://api.web3forms.com/submit', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
           body: JSON.stringify({
             access_key: 'b92e5d80-f295-4772-9998-b5e3aaeba310',
-            subject: 'Intro call request: ' + site,
+            subject: 'Intro call request: ' + hotel,
             from_name: 'Satori intro call form',
             replyto: email,
             Name: form.elements.name.value.trim(),
             Email: email,
-            Website: site,
+            Hotel: hotel,
             Note: form.elements.note.value.trim()
           })
         }).then(function (r) { return r.json(); })
