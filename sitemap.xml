@@ -36,7 +36,7 @@
   </url>
   <url>
     <loc>https://satori-destinations.com/insights/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -52,6 +52,16 @@
   <url>
     <loc>https://satori-destinations.com/insights/hotel-marketing-cost/</loc>
     <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://satori-destinations.com/insights/google-free-booking-links/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://satori-destinations.com/insights/sell-buyouts-weddings-retreats/</loc>
+    <lastmod>2026-12-05</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
