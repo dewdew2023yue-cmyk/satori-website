@@ -68,6 +68,8 @@ From Toronto and New York, with independent hotels, inns and resorts across Cana
 
 ## Insights (articles for hotel owners)
 
+- [How does a boutique hotel get recommended by ChatGPT and AI search?](https://satori-destinations.com/insights/hotel-ai-search/): plain facts on your website, structured data, Google Business Profile, consistent listings, fresh reviews, worked example, how to check where you stand
+- [How should a boutique hotel reply to Google reviews?](https://satori-destinations.com/insights/hotel-google-reviews/): why replies matter, what to say to five-star and one-star reviews, how fast to reply, templated replies, getting more recent reviews, worked example
 - [What is a good conversion rate for a hotel website?](https://satori-destinations.com/insights/hotel-website-conversion-rate/): how to calculate it, the 2 percent average, why boutique hotels sit lower, where visitors drop out, worked example, a monthly check
 - [How can a small hotel get more repeat guests with email?](https://satori-destinations.com/insights/hotel-email-marketing/): pre-arrival and post-stay emails, seasonal newsletters, abandoned booking reminders, segmentation benchmarks, consent under Canada's anti-spam law, worked example
 - [What should a hotel offer guests for booking direct?](https://satori-destinations.com/insights/hotel-direct-booking-perks/): what guests say they want, perks compared by cost, break-even math, booking-site contracts, where to show the offer
