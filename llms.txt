@@ -68,6 +68,8 @@ From Toronto and New York, with independent hotels, inns and resorts across Cana
 
 ## Insights (articles for hotel owners)
 
+- [Should a boutique hotel bid on its own name in Google Ads?](https://satori-destinations.com/insights/hotel-brand-search-ads/): whether booking sites bid on your name, Google's trademark policy, how to check your search results, break-even math, campaign setup and testing
+- [Which numbers should a boutique hotel owner check every week?](https://satori-destinations.com/insights/hotel-weekly-numbers/): occupancy, ADR and RevPAR defined, direct share and commission, net RevPAR, on-the-books pacing, worked example, a ten-minute Monday routine
 - [How does a boutique hotel get recommended by ChatGPT and AI search?](https://satori-destinations.com/insights/hotel-ai-search/): plain facts on your website, structured data, Google Business Profile, consistent listings, fresh reviews, worked example, how to check where you stand
 - [How should a boutique hotel reply to Google reviews?](https://satori-destinations.com/insights/hotel-google-reviews/): why replies matter, what to say to five-star and one-star reviews, how fast to reply, templated replies, getting more recent reviews, worked example
 - [What is a good conversion rate for a hotel website?](https://satori-destinations.com/insights/hotel-website-conversion-rate/): how to calculate it, the 2 percent average, why boutique hotels sit lower, where visitors drop out, worked example, a monthly check
