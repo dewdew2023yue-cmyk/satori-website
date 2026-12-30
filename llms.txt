@@ -68,6 +68,8 @@ From Toronto and New York, with independent hotels, inns and resorts across Cana
 
 ## Insights (articles for hotel owners)
 
+- [How do I know if my hotel room rates are too low?](https://satori-destinations.com/insights/hotel-room-rates-too-low/): warning signs, occupancy versus RevPAR, 2026 and 2027 rate forecasts, break-even math for a rate increase, raising rates in small steps
+- [What photos does a boutique hotel need to get more bookings?](https://satori-destinations.com/insights/hotel-photos/): shot list for rooms and shared spaces, how many photos, Google and Booking.com size rules, what to avoid, phone versus professional, worked example
 - [Should a boutique hotel bid on its own name in Google Ads?](https://satori-destinations.com/insights/hotel-brand-search-ads/): whether booking sites bid on your name, Google's trademark policy, how to check your search results, break-even math, campaign setup and testing
 - [Which numbers should a boutique hotel owner check every week?](https://satori-destinations.com/insights/hotel-weekly-numbers/): occupancy, ADR and RevPAR defined, direct share and commission, net RevPAR, on-the-books pacing, worked example, a ten-minute Monday routine
 - [How does a boutique hotel get recommended by ChatGPT and AI search?](https://satori-destinations.com/insights/hotel-ai-search/): plain facts on your website, structured data, Google Business Profile, consistent listings, fresh reviews, worked example, how to check where you stand
@@ -84,4 +86,4 @@ From Toronto and New York, with independent hotels, inns and resorts across Cana
 - [How can an independent hotel cut OTA commissions?](https://satori-destinations.com/insights/reduce-ota-commissions/): rate parity, reasons to book direct, mobile booking path, Google, repeat guests
 - [How much does marketing cost for an independent hotel?](https://satori-destinations.com/insights/hotel-marketing-cost/): doing it yourself, hiring, freelancers and agencies, plus booking-site commission
 
-Last updated: December 16, 2026
+Last updated: December 30, 2026
